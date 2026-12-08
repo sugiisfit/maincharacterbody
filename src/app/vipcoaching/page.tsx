@@ -6,9 +6,9 @@ import VideoTestimonials from "@/components/VideoTestimonials";
 import "./sugii.css";
 
 export const metadata: Metadata = {
-  title: "Sugii Coaching | The L.E.A.N. Lifestyle System",
+  title: "Sugii Coaching | Build a Body That Looks Good and Performs",
   description:
-    "Online coaching for men who are done looking the same. Drop the fat, build real muscle, and keep your lifestyle with Sugii's L.E.A.N. Lifestyle System.",
+    "1-on-1 coaching that combines calisthenics and weights to build a physique you're proud of. Led by a 3x national competitor. Apply for a free strategy call.",
 };
 
 const CALENDLY = "https://calendly.com/sugiisfit/qualificationcall";
@@ -25,13 +25,13 @@ export default function VipCoachingPage() {
       {/* ── HERO ── */}
       <section className="s-hero">
         <div className="s-hero__headline">
-          Drop The Fat &nbsp;&middot;&nbsp; Build The Muscle &nbsp;&middot;&nbsp;{" "}
-          <em>Keep Your Lifestyle</em>
+          Build a Body That Looks Good &nbsp;&middot;&nbsp;{" "}
+          <em>And Actually Performs</em>
         </div>
 
         <p className="s-hero__subheadline">
-          The coaching system for men who are done looking the same after years
-          of trying.
+          1-on-1 coaching that combines calisthenics and weights to build
+          the physique you actually want. No crash diets. No 6-day splits.
         </p>
 
         <div>
@@ -138,22 +138,21 @@ export default function VipCoachingPage() {
       {/* ── VSL ── */}
       <section className="s-hero" style={{ paddingTop: 0 }}>
         <p className="s-hero__sub" style={{ marginBottom: 6 }}>
-          Most guys think they need to train harder.
+          Most guys pick one lane. Pure gym. Pure calisthenics.
           <br />
-          That&apos;s exactly what makes it worse.
+          And they wonder why their physique is missing something.
         </p>
 
         <p className="s-hero__sub" style={{ marginBottom: 6 }}>
-          You don&apos;t need another 6-day split.
+          Calisthenics builds the athleticism, the skills, the body control.
           <br />
-          You don&apos;t need to live on chicken and rice.
+          Weights build the size, the legs, the detail.
           <br />
-          You don&apos;t need the gym to become your whole personality.
+          You need both. That&apos;s the system.
         </p>
 
         <p className="s-hero__sub" style={{ marginBottom: 6 }}>
-          You need the right stimulus, the right food, 3&ndash;4 sessions a
-          week.
+          3&ndash;4 sessions a week. The right food. No overcomplication.
         </p>
 
         <p className="s-hero__sub" style={{ marginBottom: 14 }}>
@@ -261,9 +260,9 @@ export default function VipCoachingPage() {
           <div className="s-deliv-card">
             <h3>The L.E.A.N. System Walkthrough</h3>
             <p>
-              Get a full breakdown of the exact system Sugii used to win a UK
-              Championship while managing work, travel, and a social life, and
-              how it&apos;s transformed 100+ clients.
+              Get a full breakdown of the hybrid calisthenics and weights system
+              that Sugii used to compete nationally in three different sports,
+              and how it&apos;s transformed 100+ clients.
             </p>
           </div>
           <div className="s-deliv-card">
@@ -295,7 +294,7 @@ export default function VipCoachingPage() {
           <div className="s-authority__photo" style={{ aspectRatio: "1/1", borderRadius: 10, overflow: "hidden", border: "1px solid rgba(201,168,76,.22)" }}>
             <Image
               src="/images/transformations/coach-photo.png"
-              alt="Sugii, 2nd Place UK Weighted Calisthenics, IFBB Bodybuilding Competitor"
+              alt="Sugii, 2nd Place UK Weighted Calisthenics, IFBB Bodybuilding Competitor, Nepalese Powerlifting Champion"
               width={600}
               height={600}
               style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 15%" }}
@@ -304,7 +303,7 @@ export default function VipCoachingPage() {
 
           <div className="s-authority__content">
             <div className="s-auth-badge">
-              2nd Place UK Weighted Calisthenics &middot; u80kg &middot; IFBB Bodybuilding Competitor
+              2nd Place UK Weighted Calisthenics &middot; u80kg &middot; IFBB Bodybuilding Competitor &middot; Nepalese Powerlifting Champion
             </div>
 
             <h2>
@@ -314,19 +313,19 @@ export default function VipCoachingPage() {
             </h2>
 
             <p>
-              I&apos;ve been where you are. Packed calendar, long hours, constant
-              travel, still trying to build a physique worth showing off. As
-              someone who worked in finance and competed in calisthenics
-              nationally, I built the L.E.A.N. Lifestyle System out of
-              necessity, because generic &ldquo;eat less, move more&rdquo;
-              advice simply doesn&apos;t work for high performers.
+              I&apos;ve competed in calisthenics, bodybuilding, and powerlifting
+              at a national level. I&apos;ve stayed lean year round for the past
+              5 years while building strength most people don&apos;t believe is
+              natural. Right now I&apos;m training for 4 Guinness World Records
+              in ring muscle-ups.
             </p>
 
             <p>
-              Since then I&apos;ve helped over 100 busy professionals drop fat,
-              build real muscle, and genuinely enjoy the process. Without
-              sacrificing their career, their social life, or their sanity. Now I
-              want to do the same for you.
+              I built this system because I got tired of choosing between
+              looking good and being athletic. Calisthenics gave me the skills
+              and body control. Weights gave me the size and the legs. Combining
+              both is what built this physique. I&apos;ve used the same approach
+              to help over 100 men build bodies they&apos;re actually proud of.
             </p>
 
             <div className="s-stats-row">
@@ -335,12 +334,12 @@ export default function VipCoachingPage() {
                 <span className="s-stat-lbl">Clients Transformed</span>
               </div>
               <div className="s-stat-box">
-                <span className="s-stat-num">2nd</span>
-                <span className="s-stat-lbl">UK Calisthenics 2022</span>
+                <span className="s-stat-num">3x</span>
+                <span className="s-stat-lbl">National Competitor</span>
               </div>
               <div className="s-stat-box">
-                <span className="s-stat-num">6+</span>
-                <span className="s-stat-lbl">Years Coaching</span>
+                <span className="s-stat-num">10+</span>
+                <span className="s-stat-lbl">Years Training</span>
               </div>
             </div>
           </div>
@@ -378,7 +377,7 @@ export default function VipCoachingPage() {
             },
             {
               q: "\u201CWhat does it actually cost?\u201D",
-              a: "Coaching starts from \u00A3450/month ($600/month). The strategy call is free with zero obligation. We\u2019ll figure out if it\u2019s the right fit before anything else.",
+              a: "The strategy call is completely free with zero obligation. On that call we\u2019ll talk through your goals, your situation, and whether coaching is the right fit. If it is, I\u2019ll walk you through exactly what\u2019s included and the investment. No surprises.",
             },
           ].map((item) => (
             <div key={item.q} className="s-faq__item">
